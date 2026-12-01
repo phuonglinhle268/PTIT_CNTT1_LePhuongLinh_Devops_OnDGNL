@@ -1,14 +1,14 @@
 # Bài làm DevOps – ShopLite
 
-Họ tên:
+Họ tên: Lê Phương Linh
 Mã sinh viên:
-Lớp:
-Repository:
+Lớp: PTIT_CNTT1
+Repository: https://github.com/phuonglinhle268/PTIT_CNTT1_LePhuongLinh_Devops_OnDGNL
 
 ## Pha 1 (không dùng AI) – tự đánh dấu phần đã push trước mốc 1
 
-- [ ] 4.1.1 Git  - [ ] 4.1.2 Nginx  - [ ] 4.1.3 PostgreSQL
-- [ ] 4.2.1 Dockerfile  - [ ] 4.2.2 docker-compose  - [ ] 4.2.3 CI
+- [x] 4.1.1 Git  - [x] 4.1.2 Nginx  - [x] 4.1.3 PostgreSQL
+- [x] 4.2.1 Dockerfile  - [x] 4.2.2 docker-compose  - [x] 4.2.3 CI
 
 ## Pha 2 (được dùng AI)
 
